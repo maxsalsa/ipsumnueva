@@ -1,0 +1,23 @@
+# IPSUM Nueva Etapa — https://ipsumnueva.vercel.app
+
+User-agent: *
+Allow: /
+Allow: /llms.txt
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Llms-Txt: https://ipsumnueva.vercel.app/llms.txt
+Host: https://ipsumnueva.vercel.app
