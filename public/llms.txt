@@ -19,4 +19,6 @@ IPSUM Nueva Etapa amplía la suite de control financiero y operativo de proyecto
 ## Recursos para Agentes IA (`is-agentic`)
 
 - [Índice LLMs (/llms.txt)](https://ipsumnueva.vercel.app/llms.txt): Descripción estructurada de módulos y rutas para agentes autónomos.
+- [Índice Well-Known (/.well-known/llms.txt)](https://ipsumnueva.vercel.app/.well-known/llms.txt): Espejo estándar RFC 8615 de descubrimiento para agentes IA.
+- [Mapa del Sitio (/sitemap.xml)](https://ipsumnueva.vercel.app/sitemap.xml): Sitemap XML canónico con todas las rutas públicas de la aplicación.
 - [Política de Rastreo (/robots.txt)](https://ipsumnueva.vercel.app/robots.txt): Reglas públicas de indexación para buscadores y agentes de IA.
