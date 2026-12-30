@@ -1,0 +1,24 @@
+# IPSUM Nueva Etapa — Gestión Financiera, Partidas y Generadores de Obra
+
+> Aplicación web integral para administración de movimientos financieros, catálogo de insumos, partidas constructivas, generadores de obra, proyectos y renovaciones (`https://ipsumnueva.vercel.app`).
+
+IPSUM Nueva Etapa amplía la suite de control financiero y operativo de proyectos en colones costarricenses (`₵`), articulando movimientos simples y avanzados con partidas presupuestarias, catálogos técnicos, generadores automatizados e importación estructurada de datos.
+
+## Módulos y Rutas Principales
+
+- [Panel Ejecutivo (/)](https://ipsumnueva.vercel.app/): Balance consolidado del período con desglose de ingresos, egresos administrativos, proyectos y otros rubros.
+- [Bienvenida (/bienvenida)](https://ipsumnueva.vercel.app/bienvenida): Flujo inicial de incorporación y navegación guiada.
+- [Movimientos (/movimientos)](https://ipsumnueva.vercel.app/movimientos): Consulta, registro rápido (`/movimientos/nuevo`) y registro avanzado (`/movimientos/nuevo-avanzado`) de transacciones.
+- [Proyectos (/proyectos)](https://ipsumnueva.vercel.app/proyectos): Control financiero y operativo por proyecto activo.
+- [Partidas (/partidas)](https://ipsumnueva.vercel.app/partidas): Administración y edición de partidas presupuestarias de construcción.
+- [Catálogo (/catalogo)](https://ipsumnueva.vercel.app/catalogo): Gestión y alta (`/catalogo/crear`) de conceptos, materiales y rubros estandarizados.
+- [Generadores (/generadores)](https://ipsumnueva.vercel.app/generadores): Configuración y creación (`/generadores/crear`) de generadores de obra y cuantificación.
+- [Renovaciones (/renovaciones)](https://ipsumnueva.vercel.app/renovaciones): Seguimiento y creación (`/renovaciones/crear`) de ciclos de renovación y mantenimiento.
+- [Cargar Información (/cargar-informacion)](https://ipsumnueva.vercel.app/cargar-informacion): Importación estructurada de movimientos y catálogos.
+
+## Recursos para Agentes IA (`is-agentic`)
+
+- [Índice LLMs (/llms.txt)](https://ipsumnueva.vercel.app/llms.txt): Descripción estructurada de módulos y rutas para agentes autónomos.
+- [Índice Well-Known (/.well-known/llms.txt)](https://ipsumnueva.vercel.app/.well-known/llms.txt): Espejo estándar RFC 8615 de descubrimiento para agentes IA.
+- [Mapa del Sitio (/sitemap.xml)](https://ipsumnueva.vercel.app/sitemap.xml): Sitemap XML canónico con todas las rutas públicas de la aplicación.
+- [Política de Rastreo (/robots.txt)](https://ipsumnueva.vercel.app/robots.txt): Reglas públicas de indexación para buscadores y agentes de IA.

@@ -3,6 +3,8 @@
 User-agent: *
 Allow: /
 Allow: /llms.txt
+Allow: /.well-known/llms.txt
+Allow: /sitemap.xml
 
 User-agent: Googlebot
 Allow: /
@@ -19,5 +21,6 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+Sitemap: https://ipsumnueva.vercel.app/sitemap.xml
 # Llms-Txt: https://ipsumnueva.vercel.app/llms.txt
 Host: https://ipsumnueva.vercel.app
