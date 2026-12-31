@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
+import { TurnstileWidget } from "@/components/turnstile-widget"
 import { ArrowLeft } from "lucide-react"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
@@ -17,10 +18,10 @@ export default function NuevoMovimiento() {
   const [proyecto, setProyecto] = useState("")
   const [fecha, setFecha] = useState("")
   const [monto, setMonto] = useState("")
+  const [turnstileReset, setTurnstileReset] = useState(0)
 
   const handleGuardar = () => {
-    // Aquí iría la lógica para guardar
-    console.log("[v0] Guardando movimiento:", { tipo, detalle, descripcion, proyecto, fecha, monto })
+    setTurnstileReset((n) => n + 1)
     router.push("/")
   }
 
@@ -128,6 +129,9 @@ export default function NuevoMovimiento() {
               onChange={(e) => setMonto(e.target.value)}
               className="bg-gray-50 border-gray-200"
             />
+          </div>
+          <div className="pt-2">
+            <TurnstileWidget action="financial_entry" resetSignal={turnstileReset} />
           </div>
         </div>
 
